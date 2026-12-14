@@ -1,0 +1,6 @@
+out/
+*.class
+.DS_Store
+*.bak
+*.vpp.bak*
+*.vpp.lck
